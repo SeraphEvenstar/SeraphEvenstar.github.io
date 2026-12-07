@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seraph's Pages</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:48px 20px;color:#1d2433;background:#f7f8fb;line-height:1.6}
+h1{margin:0 0 8px}
+.toggle{position:fixed;top:16px;right:16px}
+.toggle button{border:1px solid #c9cfdc;background:#fff;padding:6px 12px;border-radius:999px;cursor:pointer;font-weight:600}
+.toggle button.on{background:#2b5cff;color:#fff;border-color:#2b5cff}
+[data-lang]{display:none}
+body.en [data-lang=en],body.es [data-lang=es]{display:block}
+</style>
+</head>
+<body class="en">
+<div class="toggle"><button id="b-en" class="on" onclick="setLang('en')">EN</button> <button id="b-es" onclick="setLang('es')">ES</button></div>
+<div data-lang="en"><h1>Seraph's Pages</h1><p>Shared pages live here. If someone sent you a link, it opens directly. No login needed.</p></div>
+<div data-lang="es"><h1>Páginas de Seraph</h1><p>Aquí viven las páginas compartidas. Si alguien te envió un enlace, se abre directamente. No necesitas iniciar sesión.</p></div>
+<script>function setLang(l){document.body.className=l;document.getElementById('b-en').className=l==='en'?'on':'';document.getElementById('b-es').className=l==='es'?'on':'';}</script>
+</body>
+</html>
